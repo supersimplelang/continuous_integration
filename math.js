@@ -13,4 +13,4 @@ function isOdd(num) {
 }
 
 
-module.export = { add, multiply, isOdd };
+module.exports = { add, multiply, isOdd };
